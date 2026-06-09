@@ -1,0 +1,6 @@
+[package]
+name = "Product_of_consecutive_Fib_numbers"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
